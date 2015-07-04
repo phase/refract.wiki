@@ -68,7 +68,7 @@ v  <  <
 ^  <  <
 ```
 
-`z` and `y` reflect the direction of movement base on where it hits the letter. The stacks are printed after each example (not taking into account that they wrap around forever).
+`z` and `y` reflect the direction of movement base on where it hits the letter. The stacks are printed after each example (not taking into account that code starts at the top left and wraps around forever).
 
 ```
 2
