@@ -67,3 +67,65 @@ v  <  <
  n n n
 ^  <  <
 ```
+
+`z` and `y` reflect the direction of movement base on where it hits the letter. The stacks are printed after each example (not taking into account that they wrap around forever).
+
+```
+2
+ 2
+  2
+111z
+```
+
+**111222**
+
+
+```
+z222
+ 1
+  1
+   1
+```
+
+**111222**
+
+```
+z111
+ 2
+  2
+   2
+```
+
+**111222**
+
+```
+1
+z
+```
+
+**11**
+
+```
+z
+1
+```
+
+**11**
+
+```
+111y
+  2
+ 2
+2
+```
+
+**111222**
+
+```
+y111
+ 2
+  2
+   2
+```
+
+**111222**
