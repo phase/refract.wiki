@@ -24,7 +24,7 @@
  * `@` Swap the third value on the stack to the top
  * `r` Reverse the stack.
  * `l` Push the length of the stack onto the stack.
- * `m` Push 0 if the stack is empty, 1 if not
+ * `m` Push 1 if the stack is empty, 0 if not
  * `[` Pop x off the stack and create a new stack, moving x values from the old stack onto the new one.
  * `]` Remove the current stack, moving its values to the top of the underlying stack.
 
