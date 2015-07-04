@@ -1,7 +1,8 @@
 #Movement and execution
 
- * `> < ^ v` Change the direction of the instruction pointer (right, left, up, down respectively)
+ * `> < ^ v` Change the direction (right, left, up, down respectively)
  * `/ \ | _ #` Mirrors; the IP will change direction depending on what direction it already has.
+ * `y z` Changes the direction diagonally depending on how it hits each letter
  * `x` Random direction.
  * `!` Trampoline - skip the following instruction.
  * `?` Conditional trampoline - pop one value off the stack. The next instruction is only executed if the popped value is non-zero.
