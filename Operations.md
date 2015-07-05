@@ -5,7 +5,7 @@
  * `y z` Changes the direction diagonally depending on how it hits each letter
  * `x` Random direction.
  * `!` Trampoline - skip the following instruction.
- * `?` Conditional trampoline - pop one value off the stack. The next instruction is only executed if the popped value is non-zero.
+ * `?` Conditional trampoline - pop one value off the stack. The next instruction is skipped if the popped value is zero.
  * `.` Jump - pop y and x off the stack, and move the IP to (x,y) in the codebox. The current direction is retained.
 
 #Literals and operators
