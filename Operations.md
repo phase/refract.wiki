@@ -15,6 +15,7 @@
  * `=` Equals. Pop x and y off the stack, and push 1 if y = x, and 0 otherwise.
  * `) (` Greater than and less than, respectively. Pop x and y off the stack, and push 1 if y operator x, and 0 otherwise.
  * `' "` Single and double quote - enable string parsing. String parsing pushes every character found to the stack until it finds a closing quote.
+ * `E` Push 1 if the top of the stack is even, 0 otherwise
 
 #Stack manipulation
 
