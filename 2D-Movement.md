@@ -1,4 +1,4 @@
-2D languages are completely different from normal languages. Each character represents a function or operation, and the way the characters are read depends on the direction the interpreter is reading them from.
+**2D** languages are completely different from normal languages. Each character represents a function or operation, and the way the characters are read depends on the direction the interpreter is reading them from.
 
 **refract** revolves around stacks and a register. We'll only use one stack for these examples.
 
