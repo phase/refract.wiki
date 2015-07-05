@@ -16,6 +16,8 @@
  * `) (` Greater than and less than, respectively. Pop x and y off the stack, and push 1 if y operator x, and 0 otherwise.
  * `' "` Single and double quote - enable string parsing. String parsing pushes every character found to the stack until it finds a closing quote.
  * `E` Push 1 if the top of the stack is even, 0 otherwise
+ * `√` Pop the top value and push the square root of it
+ * `π` Push PI
 
 #Stack manipulation
 
@@ -28,6 +30,8 @@
  * `m` Push 1 if the stack is empty, 0 if not
  * `[` Pop x off the stack and create a new stack, moving x values from the old stack onto the new one.
  * `]` Remove the current stack, moving its values to the top of the underlying stack.
+ * `Σ` Pop everything off the stack, add all the values, and push the sum
+ * `Π` Pop everything off the stack, multiply all the values, and push the product
 
 #Input/output
 
@@ -41,5 +45,7 @@
  * `g` Pop y and x off the stack, and push the value at x,y in the codebox. Empty cells are equal to 0.
  * `p` Pop y, x, and v off the stack, and change the value at x,y to v. E.g. 123p puts 1 at 2,3 in the grid
  * `;` Halt the program
+ * `Ø` Set the portal to the current position
+ * `O` Go to the current portal's position
 
 The space character is simply a NOP and is allowed anywhere.
