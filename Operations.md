@@ -1,4 +1,4 @@
-#Movement and execution
+##Movement and execution
 
  * `> < ^ v` Change the direction (right, left, up, down respectively)
  * `/ \ | _ #` Mirrors; the IP will change direction depending on what direction it already has.
@@ -8,7 +8,7 @@
  * `?` Conditional trampoline - pop one value off the stack. The next instruction is skipped if the popped value is zero.
  * `.` Jump - pop y and x off the stack, and move the IP to (x,y) in the codebox. The current direction is retained.
 
-#Literals and operators
+##Literals and operators
 
  * `0-9 a-f` Push the corresponding value onto the stack. `a = 10, ..., f = 15`
  * `+ - * , %` Addition, subtraction, multiplication, division and modulo, respectively. Pop x and y off the stack, and push y operator x. Division is float division (meaning 94,n; outputs 2.25 and not 2). Division by 0 raises an error.
@@ -19,7 +19,7 @@
  * `√` Pop the top value and push the square root of it
  * `π` Push PI
 
-#Stack manipulation
+##Stack manipulation
 
  * `:` Duplicate the top value on the stack
  * `~` Remove the top value from the stack
@@ -33,13 +33,13 @@
  * `Σ` Pop everything off the stack, add all the values, and push the sum
  * `Π` Pop everything off the stack, multiply all the values, and push the product
 
-#Input/output
+##Input/output
 
  * `o n` Pop and output as a character and a number, respectively. Output is written to stdout.
  * `i` Read one character from stdin and push it to the stack. The character should not be shown when read from console. When no more input is available, -1 is pushed.
  * `j` Read the stdin as a number
 
-#Reflection/miscellaneous
+##Reflection/miscellaneous
 
  * `&` Pop the top value off the stack and put it in the register. Calling & again will take the value in the register and put it back on the stack. See The register.
  * `g` Pop y and x off the stack, and push the value at x,y in the codebox. Empty cells are equal to 0.
