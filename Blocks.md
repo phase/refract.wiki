@@ -1,4 +1,4 @@
-Blocks can be made with `{}`.
+**Blocks** can be made with `{}`.
 
 ```
 {"hello world"r}h {o}phv
